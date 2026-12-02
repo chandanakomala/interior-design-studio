@@ -152,7 +152,7 @@ body {
     height: 480px;
     background:
         linear-gradient(#0003, #0003),
-        url("images/project-main.jpg") center/cover;
+        url("https://res.cloudinary.com/dggd55ck5/image/upload/v1796211705/project-main.jpg") center/cover;
     display: flex;
     align-items: end;
     padding: 60px 8%;
@@ -238,6 +238,15 @@ section {
     gap: 22px;
 }
 
+
+
+.material img {
+    width: 100%;
+    height: 180px;       /* or use aspect-ratio: 4 / 3; instead of fixed height */
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
 .material {
     display: flex;
     flex-direction: column;
