@@ -1,0 +1,162 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f4f1;
+    color: #30251f;
+}
+
+/* Main Section */
+
+.modular-kitchen-section {
+    width: 90%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 65px 0;
+}
+
+/* Heading */
+
+.modular-kitchen-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.modular-kitchen-subtitle {
+    color: #a77b50;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.modular-kitchen-heading h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    color: #30251f;
+}
+
+.modular-kitchen-description {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #756b63;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Cards Grid */
+
+.modular-kitchen-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+/* Individual Card */
+
+.modular-kitchen-card {
+    display: block;
+    background-color: #ffffff;
+    text-decoration: none;
+    color: #30251f;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.modular-kitchen-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Images */
+
+.modular-kitchen-image {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+}
+
+.modular-kitchen-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.modular-kitchen-card:hover .modular-kitchen-image img {
+    transform: scale(1.08);
+}
+
+/* Card Content */
+
+.modular-kitchen-content {
+    padding: 25px 28px 30px;
+}
+
+.modular-kitchen-content h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.modular-kitchen-content p {
+    color: #756b63;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.modular-kitchen-content span {
+    color: #a77b50;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .modular-kitchen-grid {
+        gap: 22px;
+    }
+
+    .modular-kitchen-image {
+        height: 260px;
+    }
+
+    .modular-kitchen-heading h1 {
+        font-size: 32px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .modular-kitchen-section {
+        width: 92%;
+        padding: 40px 0;
+    }
+
+    .modular-kitchen-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .modular-kitchen-image {
+        height: 250px;
+    }
+
+    .modular-kitchen-heading h1 {
+        font-size: 28px;
+    }
+
+    .modular-kitchen-content {
+        padding: 22px;
+    }
+}

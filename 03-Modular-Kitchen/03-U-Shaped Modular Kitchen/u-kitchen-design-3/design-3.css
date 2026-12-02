@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f4f1;
+    color: #30251f;
+}
+
+.luxury-u-back {
+    display: inline-block;
+    margin: 25px 5%;
+    color: #a77b50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.luxury-u-back:hover {
+    color: #30251f;
+}
+
+.luxury-u-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: 20px auto 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.luxury-u-image img {
+    width: 100%;
+    height: 680px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.luxury-u-content {
+    padding: 20px 10px;
+}
+
+.luxury-u-label {
+    color: #a77b50;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.luxury-u-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.luxury-u-description {
+    color: #665b53;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.luxury-u-content h2 {
+    font-size: 21px;
+    margin: 22px 0 12px;
+}
+
+.luxury-u-content ul {
+    padding-left: 22px;
+    line-height: 2;
+    color: #665b53;
+}
+
+.luxury-u-price {
+    margin: 30px 0;
+    padding: 20px;
+    background: #ebe5dc;
+    border-left: 4px solid #a77b50;
+    border-radius: 6px;
+}
+
+.luxury-u-price span {
+    color: #665b53;
+    font-size: 14px;
+}
+
+.luxury-u-price h2 {
+    color: #a77b50;
+    font-size: 30px;
+    margin: 8px 0 0;
+}
+
+.luxury-u-button {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #a77b50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.luxury-u-button:hover {
+    background: #30251f;
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+    .luxury-u-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .luxury-u-image img {
+        height: 450px;
+    }
+
+    .luxury-u-content h1 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 500px) {
+    .luxury-u-container {
+        width: 92%;
+    }
+
+    .luxury-u-image img {
+        height: 300px;
+    }
+
+    .luxury-u-content h1 {
+        font-size: 28px;
+    }
+}

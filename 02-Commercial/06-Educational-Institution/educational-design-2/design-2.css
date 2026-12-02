@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f4f1;
+    font-family: Arial, sans-serif;
+    color: #30251f;
+}
+
+.back-design-link {
+    display: inline-block;
+    margin: 30px 5%;
+    color: #a77b50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-design-link:hover {
+    color: #30251f;
+}
+
+.college-interior-details {
+    width: 90%;
+    margin: 10px auto 50px;
+    display: flex;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.college-interior-image {
+    width: 50%;
+}
+
+.college-interior-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 650px;
+    object-fit: cover;
+    display: block;
+}
+
+.college-interior-info {
+    width: 50%;
+    padding: 40px;
+}
+
+.design-category {
+    color: #a77b50;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.college-interior-info h1 {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.design-description {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.college-interior-info h2 {
+    font-size: 20px;
+    margin: 22px 0 12px;
+}
+
+.college-interior-info ul {
+    padding-left: 22px;
+    color: #555;
+    line-height: 2;
+}
+
+.college-interior-price {
+    background-color: #f5f4f1;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.college-interior-price p {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.college-interior-price h2 {
+    color: #a77b50;
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+.college-interior-price small {
+    color: #777;
+    line-height: 1.5;
+}
+
+.college-interior-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.add-cart-btn,
+.save-design-btn {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.add-cart-btn {
+    background-color: #a77b50;
+    color: white;
+}
+
+.save-design-btn {
+    background-color: #30251f;
+    color: white;
+}
+
+.add-cart-btn:hover,
+.save-design-btn:hover {
+    opacity: 0.85;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 700px) {
+
+    .college-interior-details {
+        flex-direction: column;
+    }
+
+    .college-interior-image,
+    .college-interior-info {
+        width: 100%;
+    }
+
+    .college-interior-image img {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .college-interior-info {
+        padding: 25px;
+    }
+
+    .college-interior-info h1 {
+        font-size: 26px;
+    }
+
+    .college-interior-buttons {
+        flex-direction: column;
+    }
+}

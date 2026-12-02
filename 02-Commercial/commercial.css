@@ -1,0 +1,189 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f4f1;
+    color: #30251f;
+}
+
+
+/* MAIN PAGE */
+
+.commercial-page {
+    width: 100%;
+    padding: 60px 7%;
+}
+
+
+/* PAGE HEADING */
+
+.commercial-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.commercial-subtitle {
+    color: #a77b50;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.commercial-heading h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #30251f;
+}
+
+.commercial-description {
+    font-size: 15px;
+    color: #77716c;
+    line-height: 1.7;
+}
+
+
+/* CATEGORY GRID */
+
+.commercial-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+
+/* INDIVIDUAL CARDS */
+
+.commercial-card {
+    display: block;
+    text-decoration: none;
+    color: #30251f;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.commercial-card:hover {
+    transform: translateY(-12px);
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+/* CARD IMAGES */
+
+.commercial-image {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+}
+
+.commercial-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+.commercial-card:hover .commercial-image img {
+    transform: scale(1.08);
+}
+
+
+/* CARD CONTENT */
+
+.commercial-card-content {
+    padding: 25px;
+}
+
+.commercial-card-content span {
+    color: #a77b50;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.commercial-card-content h2 {
+    font-size: 20px;
+    margin: 12px 0;
+    color: #30251f;
+}
+
+.commercial-card-content p {
+    font-size: 14px;
+    color: #77716c;
+    line-height: 1.7;
+    min-height: 48px;
+}
+
+
+/* EXPLORE TEXT */
+
+.commercial-explore {
+    margin-top: 20px;
+    color: #a77b50;
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: color 0.3s ease;
+}
+
+.commercial-card:hover .commercial-explore {
+    color: #30251f;
+}
+
+
+/* TABLET VIEW */
+
+@media (max-width: 900px) {
+
+    .commercial-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .commercial-heading h1 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* MOBILE VIEW */
+
+@media (max-width: 600px) {
+
+    .commercial-page {
+        padding: 40px 6%;
+    }
+
+    .commercial-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .commercial-heading h1 {
+        font-size: 26px;
+    }
+
+    .commercial-image {
+        height: 230px;
+    }
+
+    .commercial-card-content {
+        padding: 22px;
+    }
+
+}

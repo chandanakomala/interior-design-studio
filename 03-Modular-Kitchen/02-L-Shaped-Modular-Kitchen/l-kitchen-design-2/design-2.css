@@ -1,0 +1,188 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f4f1;
+    color: #30251f;
+}
+
+.wooden-l-kitchen-page {
+    width: 92%;
+    max-width: 1300px;
+    margin: auto;
+    padding: 40px 0 60px;
+}
+
+/* Back Link */
+
+.wooden-l-kitchen-back {
+    display: inline-block;
+    color: #a77b50;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.wooden-l-kitchen-back:hover {
+    color: #30251f;
+}
+
+/* Main Layout */
+
+.wooden-l-kitchen-details {
+    display: flex;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.09);
+}
+
+/* Image */
+
+.wooden-l-kitchen-image {
+    width: 50%;
+    min-height: 650px;
+}
+
+.wooden-l-kitchen-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 650px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Information */
+
+.wooden-l-kitchen-info {
+    width: 50%;
+    padding: 45px;
+}
+
+.wooden-l-kitchen-label {
+    color: #a77b50;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.wooden-l-kitchen-info h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #30251f;
+}
+
+.wooden-l-kitchen-description {
+    color: #756b63;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.wooden-l-kitchen-info h2 {
+    font-size: 20px;
+    margin: 22px 0 15px;
+}
+
+.wooden-l-kitchen-info ul {
+    padding-left: 20px;
+}
+
+.wooden-l-kitchen-info li {
+    color: #756b63;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* Price */
+
+.wooden-l-kitchen-price {
+    background: #f5f4f1;
+    padding: 20px;
+    margin-top: 30px;
+    border-left: 4px solid #a77b50;
+}
+
+.wooden-l-kitchen-price p {
+    color: #756b63;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.wooden-l-kitchen-price h2 {
+    color: #a77b50;
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+.wooden-l-kitchen-price span {
+    color: #756b63;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* Button */
+
+.wooden-l-kitchen-buttons {
+    margin-top: 25px;
+}
+
+.wooden-l-kitchen-buttons a {
+    display: inline-block;
+    background: #a77b50;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.wooden-l-kitchen-buttons a:hover {
+    background: #30251f;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    .wooden-l-kitchen-details {
+        flex-direction: column;
+    }
+
+    .wooden-l-kitchen-image {
+        width: 100%;
+        height: 350px;
+        min-height: 350px;
+    }
+
+    .wooden-l-kitchen-image img {
+        min-height: 350px;
+    }
+
+    .wooden-l-kitchen-info {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .wooden-l-kitchen-info h1 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .wooden-l-kitchen-page {
+        width: 94%;
+    }
+
+    .wooden-l-kitchen-info {
+        padding: 22px;
+    }
+}

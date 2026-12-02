@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f4f1;
+    font-family: Arial, sans-serif;
+}
+
+/* Back Link */
+.back-apartment-link {
+    display: inline-block;
+    margin: 25px 40px;
+    color: #a77b50;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.back-apartment-link:hover {
+    color: #30251f;
+}
+
+/* Main Section */
+.apartment-design-section {
+    padding: 20px 40px 60px;
+}
+
+/* Heading */
+.apartment-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.apartment-heading h1 {
+    color: #30251f;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.apartment-heading p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Four Design Cards */
+.apartment-category-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Individual Card */
+.apartment-design-card {
+    width: 45%;
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Card Image */
+.apartment-design-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Card Title */
+.apartment-design-card h2 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    color: white;
+    background: rgba(48, 37, 31, 0.75);
+    font-size: 21px;
+}
+
+/* Hover Effect */
+.apartment-design-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.apartment-design-card:hover img {
+    transform: scale(1.08);
+}
+
+/* Mobile Screen */
+@media (max-width: 700px) {
+
+    .apartment-design-section {
+        padding: 15px 20px 40px;
+    }
+
+    .apartment-category-container {
+        flex-direction: column;
+    }
+
+    .apartment-design-card {
+        width: 100%;
+        height: 280px;
+    }
+
+    .apartment-heading h1 {
+        font-size: 25px;
+    }
+
+}

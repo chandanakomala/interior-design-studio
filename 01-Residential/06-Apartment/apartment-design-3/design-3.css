@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f4f1;
+    font-family: Arial, sans-serif;
+}
+
+.back-design-link {
+    display: inline-block;
+    margin: 25px 40px;
+    color: #a77b50;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.back-design-link:hover {
+    color: #30251f;
+}
+
+.apartment-kitchen-details {
+    width: 90%;
+    margin: 20px auto 60px;
+    display: flex;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+.apartment-kitchen-image {
+    width: 50%;
+    height: 550px;
+}
+
+.apartment-kitchen-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.apartment-kitchen-info {
+    width: 50%;
+    padding: 35px;
+}
+
+.design-category {
+    color: #a77b50;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.apartment-kitchen-info h1 {
+    color: #30251f;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.design-description {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.apartment-kitchen-info h2 {
+    color: #30251f;
+    font-size: 19px;
+    margin: 18px 0 10px;
+}
+
+.apartment-kitchen-info ul {
+    padding-left: 22px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.apartment-kitchen-price {
+    margin-top: 22px;
+}
+
+.apartment-kitchen-price p {
+    color: #666;
+}
+
+.apartment-kitchen-price h2 {
+    color: #a77b50;
+    font-size: 25px;
+}
+
+.apartment-kitchen-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.add-cart-btn,
+.save-design-btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.add-cart-btn {
+    background-color: #a77b50;
+    color: white;
+}
+
+.save-design-btn {
+    background-color: #30251f;
+    color: white;
+}
+
+.add-cart-btn:hover,
+.save-design-btn:hover {
+    opacity: 0.8;
+}
+
+.price-note {
+    color: #888;
+    font-size: 12px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+
+    .apartment-kitchen-details {
+        flex-direction: column;
+    }
+
+    .apartment-kitchen-image {
+        width: 100%;
+        height: 300px;
+    }
+
+    .apartment-kitchen-info {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .apartment-kitchen-buttons {
+        flex-direction: column;
+    }
+}

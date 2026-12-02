@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f4f1;
+    color: #30251f;
+}
+
+.office-back-link {
+    display: inline-block;
+    margin: 30px 5%;
+    color: #a77b50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.office-back-link:hover {
+    color: #30251f;
+}
+
+.office-section {
+    width: 90%;
+    margin: 20px auto 60px;
+}
+
+.office-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.office-heading p {
+    color: #a77b50;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.office-heading h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.office-heading span {
+    color: #777;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.office-design-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.office-card {
+    display: block;
+    background-color: white;
+    text-decoration: none;
+    color: #30251f;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.office-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.office-card-image {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.office-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.office-card:hover .office-card-image img {
+    transform: scale(1.08);
+}
+
+.office-card-content {
+    padding: 25px;
+}
+
+.office-card-content h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.office-card-content p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.office-card-content span {
+    color: #a77b50;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 900px) {
+    .office-design-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .office-card-image {
+        height: 240px;
+    }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .office-design-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .office-heading h1 {
+        font-size: 27px;
+    }
+
+    .office-card-image {
+        height: 250px;
+    }
+
+    .office-card-content {
+        padding: 20px;
+    }
+}

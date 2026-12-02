@@ -1,0 +1,171 @@
+
+/* BASIC SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+/* NAVBAR SECTION */
+.header {
+    background-color: white;
+    padding: 20px 40px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo {
+    font-size: 28px;
+    color: #30251f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* NAVIGATION LINKS */
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+/* BOOKING BUTTON */
+.consult-btn {
+    background-color: #a77b50;
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+}
+
+/* SERVICES HEADING */
+.services-heading {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.services-small-title {
+    color: #a77b50;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.services-heading h1 {
+    color: #30251f;
+    font-size: 32px;
+}
+
+/* SERVICES CATEGORY SECTION */
+.services-category-section {
+    background-color: #f5f4f1;
+    padding: 55px 30px;
+}
+
+/* SERVICES CONTAINER */
+.services-category-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* SERVICE CARDS */
+.residential-service-card,
+.commercial-service-card,
+.kitchen-service-card,
+.bedroom-service-card,
+.living-room-service-card,
+.renovation-service-card {
+    width: 16.66%;
+    height: 320px;
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* CARD HOVER EFFECT */
+.residential-service-card:hover,
+.commercial-service-card:hover,
+.kitchen-service-card:hover,
+.bedroom-service-card:hover,
+.living-room-service-card:hover,
+.renovation-service-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.20);
+}
+
+/* SERVICE IMAGES */
+.residential-service-card img,
+.commercial-service-card img,
+.kitchen-service-card img,
+.bedroom-service-card img,
+.living-room-service-card img,
+.renovation-service-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* IMAGE HOVER EFFECT */
+.residential-service-card:hover img,
+.commercial-service-card:hover img,
+.kitchen-service-card:hover img,
+.bedroom-service-card:hover img,
+.living-room-service-card:hover img,
+.renovation-service-card:hover img {
+    transform: scale(1.08);
+}
+
+/* SERVICE CARD NAMES */
+.residential-service-card h3,
+.commercial-service-card h3,
+.kitchen-service-card h3,
+.bedroom-service-card h3,
+.living-room-service-card h3,
+.renovation-service-card h3 {
+    position: absolute;
+    bottom: 0;
+    background-color: #403a34;
+    color: white;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+    padding: 16px 0;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        text-align: center;
+    }
+
+    .services-category-container {
+        flex-wrap: wrap;
+    }
+
+    .residential-service-card,
+    .commercial-service-card,
+    .kitchen-service-card,
+    .bedroom-service-card,
+    .living-room-service-card,
+    .renovation-service-card {
+        width: 45%;
+        height: 250px;
+    }
+}
