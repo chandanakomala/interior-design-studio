@@ -1,0 +1,158 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f4f1;
+}
+
+/* Back link */
+.back-design-link {
+    display: inline-block;
+    margin: 25px 40px;
+    color: #a77b50;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-design-link:hover {
+    color: #30251f;
+}
+
+/* Main design section */
+.luxury-living-details {
+    display: flex;
+    gap: 40px;
+    padding: 30px 5%;
+    align-items: center;
+}
+
+/* Living room image */
+.luxury-living-image {
+    width: 50%;
+    height: 500px;
+}
+
+.luxury-living-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Design information */
+.luxury-living-info {
+    width: 50%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.design-category {
+    color: #a77b50;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.luxury-living-info h1 {
+    color: #30251f;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.design-description {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.luxury-living-info h3 {
+    color: #30251f;
+    margin-bottom: 12px;
+}
+
+.luxury-living-info ul {
+    padding-left: 20px;
+    color: #555;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.luxury-material-details {
+    margin-bottom: 22px;
+}
+
+.luxury-material-details p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.luxury-design-price {
+    margin-bottom: 22px;
+}
+
+.luxury-design-price p {
+    color: #a77b50;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Buttons */
+.luxury-design-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.add-cart-btn,
+.save-design-btn {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.add-cart-btn {
+    background-color: #a77b50;
+    color: white;
+}
+
+.save-design-btn {
+    background-color: #30251f;
+    color: white;
+}
+
+.add-cart-btn:hover,
+.save-design-btn:hover {
+    opacity: 0.85;
+}
+
+/* Mobile view */
+@media (max-width: 700px) {
+
+    .luxury-living-details {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .luxury-living-image {
+        width: 100%;
+        height: 300px;
+    }
+
+    .luxury-living-info {
+        width: 100%;
+        padding: 22px;
+    }
+
+    .luxury-living-info h1 {
+        font-size: 26px;
+    }
+
+}

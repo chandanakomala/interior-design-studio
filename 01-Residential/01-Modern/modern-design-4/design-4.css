@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f4f1;
+}
+
+.back-design-link {
+    display: inline-block;
+    margin: 25px 40px;
+    color: #a77b50;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-design-link:hover {
+    color: #30251f;
+}
+
+.dining-details {
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.dining-image {
+    width: 50%;
+    height: 500px;
+}
+
+.dining-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dining-info {
+    width: 50%;
+    padding: 35px;
+}
+
+.design-category {
+    color: #a77b50;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.dining-info h1 {
+    font-size: 32px;
+    color: #30251f;
+    margin-bottom: 18px;
+}
+
+.design-description {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.dining-info h3 {
+    color: #403a34;
+    margin-bottom: 12px;
+}
+
+.dining-info ul {
+    padding-left: 20px;
+    color: #666;
+    line-height: 1.9;
+}
+
+.material-details {
+    margin-top: 20px;
+}
+
+.material-details p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.design-price {
+    margin-top: 20px;
+}
+
+.design-price p {
+    color: #666;
+}
+
+.design-price h2 {
+    color: #a77b50;
+    margin-top: 8px;
+}
+
+.design-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.add-cart-btn,
+.save-design-btn {
+    padding: 12px 22px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.add-cart-btn {
+    background-color: #a77b50;
+    color: white;
+}
+
+.save-design-btn {
+    background-color: #30251f;
+    color: white;
+}
+
+.add-cart-btn:hover,
+.save-design-btn:hover {
+    opacity: 0.8;
+}
+
+/* Mobile View */
+@media (max-width: 700px) {
+
+    .dining-details {
+        flex-direction: column;
+    }
+
+    .dining-image,
+    .dining-info {
+        width: 100%;
+    }
+
+    .dining-image {
+        height: 300px;
+    }
+
+    .dining-info {
+        padding: 25px;
+    }
+
+    .design-buttons {
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,146 @@
+
+/* BASIC SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+/* RESIDENTIAL HEADING */
+.residential-heading {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.residential-small-title {
+    color: #a77b50;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.residential-heading h1 {
+    color: #30251f;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.residential-heading p {
+    color: #666;
+}
+
+/* RESIDENTIAL CATEGORY SECTION */
+.residential-category-section {
+    background-color: #f5f4f1;
+    padding: 50px 40px;
+}
+
+/* RESIDENTIAL CARD CONTAINER */
+.residential-category-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* RESIDENTIAL CARDS */
+.modern-residential-card,
+.traditional-residential-card,
+.luxury-residential-card,
+.contemporary-residential-card,
+.minimalist-residential-card,
+.apartment-residential-card {
+    width: 30%;
+    height: 320px;
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* CARD HOVER EFFECT */
+.modern-residential-card:hover,
+.traditional-residential-card:hover,
+.luxury-residential-card:hover,
+.contemporary-residential-card:hover,
+.minimalist-residential-card:hover,
+.apartment-residential-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.20);
+}
+
+/* CARD IMAGES */
+.modern-residential-card img,
+.traditional-residential-card img,
+.luxury-residential-card img,
+.contemporary-residential-card img,
+.minimalist-residential-card img,
+.apartment-residential-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* IMAGE HOVER EFFECT */
+.modern-residential-card:hover img,
+.traditional-residential-card:hover img,
+.luxury-residential-card:hover img,
+.contemporary-residential-card:hover img,
+.minimalist-residential-card:hover img,
+.apartment-residential-card:hover img {
+    transform: scale(1.08);
+}
+
+/* CARD TITLES */
+.modern-residential-card h3,
+.traditional-residential-card h3,
+.luxury-residential-card h3,
+.contemporary-residential-card h3,
+.minimalist-residential-card h3,
+.apartment-residential-card h3 {
+    position: absolute;
+    bottom: 0;
+    background-color: #403a34;
+    color: white;
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    padding: 16px 0;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 600px) {
+
+    .residential-category-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .modern-residential-card,
+    .traditional-residential-card,
+    .luxury-residential-card,
+    .contemporary-residential-card,
+    .minimalist-residential-card,
+    .apartment-residential-card {
+        width: 100%;
+        height: 280px;
+    }
+}
+
+/* BACK TO SERVICES BUTTON */
+.back-services-link {
+    display: inline-block;
+    margin: 20px 40px;
+    color: #a77b50;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-services-link:hover {
+    color: #30251f;
+}

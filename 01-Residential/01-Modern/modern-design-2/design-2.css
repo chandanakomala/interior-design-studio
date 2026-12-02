@@ -1,0 +1,161 @@
+
+/* BASIC SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f4f1;
+}
+
+/* BACK BUTTON */
+.back-design-link {
+    display: inline-block;
+    margin: 25px 40px;
+    color: #a77b50;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-design-link:hover {
+    color: #30251f;
+}
+
+/* BEDROOM DETAILS SECTION */
+.bedroom-details {
+    display: flex;
+    gap: 40px;
+    background-color: white;
+    margin: 20px 40px 50px;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* BEDROOM IMAGE */
+.bedroom-image {
+    width: 50%;
+}
+
+.bedroom-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* BEDROOM INFORMATION */
+.bedroom-info {
+    width: 50%;
+    padding: 15px;
+}
+
+.design-category {
+    color: #a77b50;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.bedroom-info h1 {
+    color: #30251f;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.design-description {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* DESIGN FEATURES */
+.bedroom-info h3 {
+    color: #30251f;
+    margin-bottom: 12px;
+}
+
+.bedroom-info ul {
+    padding-left: 20px;
+    color: #666;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.material-details {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* PRICE */
+.design-price {
+    margin-bottom: 25px;
+}
+
+.design-price p {
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.design-price h2 {
+    color: #a77b50;
+    font-size: 27px;
+}
+
+/* DESIGN BUTTONS */
+.design-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.add-cart-btn,
+.save-design-btn {
+    padding: 14px 22px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.add-cart-btn {
+    background-color: #a77b50;
+    color: white;
+}
+
+.save-design-btn {
+    background-color: #403a34;
+    color: white;
+}
+
+.add-cart-btn:hover,
+.save-design-btn:hover {
+    background-color: #30251f;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 700px) {
+
+    .bedroom-details {
+        flex-direction: column;
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .bedroom-image,
+    .bedroom-info {
+        width: 100%;
+    }
+
+    .bedroom-image img {
+        height: 300px;
+    }
+
+    .bedroom-info h1 {
+        font-size: 26px;
+    }
+
+    .design-buttons {
+        flex-wrap: wrap;
+    }
+}

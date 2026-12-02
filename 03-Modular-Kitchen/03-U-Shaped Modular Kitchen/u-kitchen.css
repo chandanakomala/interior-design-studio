@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f4f1;
+    color: #30251f;
+}
+
+.u-kitchen-page {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+    padding: 30px 0 60px;
+}
+
+.u-back-link {
+    display: inline-block;
+    color: #a77b50;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.u-back-link:hover {
+    color: #30251f;
+}
+
+.u-kitchen-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.u-kitchen-heading p {
+    color: #a77b50;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.u-kitchen-heading h1 {
+    font-size: 40px;
+    margin-bottom: 18px;
+}
+
+.u-kitchen-heading span {
+    color: #665b53;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.u-kitchen-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.u-kitchen-card {
+    display: block;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #30251f;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.u-kitchen-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.u-kitchen-image {
+    width: 100%;
+    height: 330px;
+    overflow: hidden;
+}
+
+.u-kitchen-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.u-kitchen-card:hover .u-kitchen-image img {
+    transform: scale(1.06);
+}
+
+.u-kitchen-info {
+    padding: 25px;
+}
+
+.u-kitchen-info h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.u-kitchen-info p {
+    color: #766b63;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.u-kitchen-info span {
+    color: #a77b50;
+    font-weight: bold;
+}
+
+/* Tablet and Mobile */
+@media (max-width: 700px) {
+    .u-kitchen-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .u-kitchen-heading h1 {
+        font-size: 32px;
+    }
+
+    .u-kitchen-image {
+        height: 280px;
+    }
+}
+
+@media (max-width: 450px) {
+    .u-kitchen-page {
+        width: 92%;
+    }
+
+    .u-kitchen-heading h1 {
+        font-size: 27px;
+    }
+
+    .u-kitchen-image {
+        height: 230px;
+    }
+
+    .u-kitchen-info {
+        padding: 20px;
+    }
+}

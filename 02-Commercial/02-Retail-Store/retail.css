@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f4f1;
+    color: #30251f;
+}
+
+.retail-back-link {
+    display: inline-block;
+    margin: 30px 5%;
+    color: #a77b50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.retail-back-link:hover {
+    color: #30251f;
+}
+
+.retail-section {
+    width: 90%;
+    margin: 20px auto 60px;
+}
+
+.retail-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.retail-heading p {
+    color: #a77b50;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.retail-heading h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.retail-heading span {
+    color: #777;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.retail-design-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.retail-card {
+    display: block;
+    background-color: white;
+    text-decoration: none;
+    color: #30251f;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.retail-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.retail-card-image {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.retail-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.retail-card:hover .retail-card-image img {
+    transform: scale(1.08);
+}
+
+.retail-card-content {
+    padding: 25px;
+}
+
+.retail-card-content h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.retail-card-content p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.retail-card-content span {
+    color: #a77b50;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 900px) {
+    .retail-design-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .retail-card-image {
+        height: 240px;
+    }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .retail-design-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .retail-heading h1 {
+        font-size: 27px;
+    }
+
+    .retail-card-image {
+        height: 250px;
+    }
+
+    .retail-card-content {
+        padding: 20px;
+    }
+}

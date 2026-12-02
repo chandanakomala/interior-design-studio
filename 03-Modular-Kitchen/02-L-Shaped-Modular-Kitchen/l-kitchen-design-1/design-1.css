@@ -1,0 +1,188 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f4f1;
+    color: #30251f;
+}
+
+.modern-l-kitchen-page {
+    width: 92%;
+    max-width: 1300px;
+    margin: auto;
+    padding: 40px 0 60px;
+}
+
+/* Back Link */
+
+.modern-l-kitchen-back {
+    display: inline-block;
+    color: #a77b50;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.modern-l-kitchen-back:hover {
+    color: #30251f;
+}
+
+/* Main Layout */
+
+.modern-l-kitchen-details {
+    display: flex;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.09);
+}
+
+/* Kitchen Image */
+
+.modern-l-kitchen-image {
+    width: 50%;
+    min-height: 650px;
+}
+
+.modern-l-kitchen-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 650px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Information */
+
+.modern-l-kitchen-info {
+    width: 50%;
+    padding: 45px;
+}
+
+.modern-l-kitchen-label {
+    color: #a77b50;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.modern-l-kitchen-info h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #30251f;
+}
+
+.modern-l-kitchen-description {
+    color: #756b63;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.modern-l-kitchen-info h2 {
+    font-size: 20px;
+    margin: 22px 0 15px;
+}
+
+.modern-l-kitchen-info ul {
+    padding-left: 20px;
+}
+
+.modern-l-kitchen-info li {
+    color: #756b63;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* Price */
+
+.modern-l-kitchen-price {
+    background: #f5f4f1;
+    padding: 20px;
+    margin-top: 30px;
+    border-left: 4px solid #a77b50;
+}
+
+.modern-l-kitchen-price p {
+    color: #756b63;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.modern-l-kitchen-price h2 {
+    color: #a77b50;
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+.modern-l-kitchen-price span {
+    color: #756b63;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* Button */
+
+.modern-l-kitchen-buttons {
+    margin-top: 25px;
+}
+
+.modern-l-kitchen-buttons a {
+    display: inline-block;
+    background: #a77b50;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.modern-l-kitchen-buttons a:hover {
+    background: #30251f;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    .modern-l-kitchen-details {
+        flex-direction: column;
+    }
+
+    .modern-l-kitchen-image {
+        width: 100%;
+        height: 350px;
+        min-height: 350px;
+    }
+
+    .modern-l-kitchen-image img {
+        min-height: 350px;
+    }
+
+    .modern-l-kitchen-info {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .modern-l-kitchen-info h1 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .modern-l-kitchen-page {
+        width: 94%;
+    }
+
+    .modern-l-kitchen-info {
+        padding: 22px;
+    }
+}
