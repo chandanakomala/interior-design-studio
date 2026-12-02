@@ -152,7 +152,7 @@ body {
     height: 480px;
     background:
         linear-gradient(#0003, #0003),
-        url("https://res.cloudinary.com/dggd55ck5/image/upload/v1796211705/project-main.jpg") center/cover;
+        url("images/project-main.jpg") center/cover;
     display: flex;
     align-items: end;
     padding: 60px 8%;
